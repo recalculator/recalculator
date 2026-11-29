@@ -1,31 +1,25 @@
-## Hey there! 👋
+## Hi, I'm Ayaan
 
-I'm Ayaan, a Computer Science student at the University of Illinois Urbana-Champaign.
+I'm a CS student at UIUC. I build backend systems, developer tools, and AI products that are useful in practice, and I like being able to prove they work.
 
-I like building things from scratch, especially backend systems and AI products. The fun part for me is turning an idea into something people can actually use.
+### Crashpad
 
-### What I'm into 🚀
+**[Crashpad](https://github.com/recalculator/crashpad)** checks whether a backend change breaks behavior that already worked. It runs the base commit and the changed commit side by side, against throwaway PostgreSQL databases and real app processes, and reports each regression with evidence such as SQL errors, HTTP responses, and logs.
 
-- ⚙️ Building fast, reliable software
-- 🤖 Finding useful ways to put AI into real products
-- 💡 Taking projects from “what if?” to a working version
+- **Five check areas:** database compatibility, API contracts, configuration and startup, permissions, and multi-step workflows. Setup is auto-discovered for Node/TypeScript + Postgres. Permission and workflow expectations come from scenarios you write, because Crashpad never guesses what should be private.
+- **GitHub integration:** a GitHub App that runs checks on the repo's own GitHub Actions and reports them as PR check runs.
+- **Optional Claude repairs:** a failing check can hand off to your own Claude subscription. Crashpad then re-runs every check against the original expectations and opens a draft fix PR only if the repair passes.
 
-### A few things I've built 🧑‍💻
+TypeScript · private beta
 
-- **[AstraExchange](https://github.com/recalculator/AstraExchange)** — A C++ order-matching engine built for speed.
-- **[JavaDB](https://github.com/recalculator/JavaDB)** — A database engine with indexing, write-ahead logging, and crash recovery.
-- **[Lexora](https://github.com/recalculator/lexora)** — An AI app that helps people spot risks in contracts and prepare for negotiations.
-- **[ADS-B Flight Pipeline](https://github.com/recalculator/adsb-flight-pipeline)** — Live aircraft tracking, from radio signals to a dashboard.
+### Other projects
 
-### Tools I use 🛠️
+- **[ADS-B Flight Pipeline](https://github.com/recalculator/adsb-flight-pipeline)**: streams live aircraft positions from the OpenSky API into PostgreSQL, with analytics views and a real-time map. It also includes an RTL-SDR Mode S decoder (PPM demodulation, CRC-24, CPR position decoding), tested on synthetic signals and published reference frames. *Python, PostgreSQL, FastAPI*
+- **[AstraExchange](https://github.com/recalculator/AstraExchange)**: a C++17 limit order book with price-time priority, IOC/FOK orders, and fixed-point prices. It matches about 3M orders/sec single-threaded on a synthetic 1M-order benchmark. *C++, CMake*
+- **[JavaDB](https://github.com/recalculator/JavaDB)**: a SQL engine built from scratch, with a recursive-descent parser, 4 KB page storage, and B+ tree indexes. A rule-based planner picks index lookups, range scans, or full scans, and `EXPLAIN` shows the choice. *Java 21*
 
-- **Languages:** Python, C++, Java, TypeScript
-- **Other tools:** React, FastAPI, PostgreSQL, Docker, PyTorch
+### Tools
 
-### A little more about me 🌎
+TypeScript/Node.js, Python, C++, Java, SQL · PostgreSQL, GitHub Actions, FastAPI
 
-- Originally from the Bay Area; now at UIUC in Champaign.
-- I enjoy figuring out *what's worth building* as much as figuring out how to build it.
-- Always happy to talk about an interesting idea or project.
-
-📫 **Find me:** [Website](https://ayaanchawla.me/) · [Email](mailto:ayaan.chawla@gmail.com)
+**Find me:** [Website](https://ayaanchawla.me/) · [Email](mailto:ayaan.chawla@gmail.com)
