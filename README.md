@@ -30,10 +30,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## GitHub Activity
-
-<img src="https://streak-stats.demolab.com/?user=recalculator&hide_current_streak=true&hide_longest_streak=true&background=0D1117&sideNums=58A6FF&sideLabels=C9D1D9&dates=8B949E&hide_border=true" alt="GitHub contributions" width="320">
-
 ---
 
 [Website](https://ayaanchawla.me/) · [LinkedIn](https://www.linkedin.com/in/ayaan-chawla/)
